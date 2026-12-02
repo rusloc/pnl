@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "grp_stmt_dia_kpis_blk",
   "position": {
     "x": 1004,
@@ -331,6 +331,5 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "grp_stmt_dia",
-  "isHidden": true
+  "parentGroupName": "grp_stmt_dia"
 }

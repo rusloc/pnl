@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
   "themeCollection": {
     "baseTheme": {
       "name": "CY26SU10",
@@ -69,6 +69,11 @@
           "type": "Image"
         },
         {
+          "name": "cf-heat-ramp.svg",
+          "path": "cf-heat-ramp.svg",
+          "type": "Image"
+        },
+        {
           "name": "cf-menu.svg",
           "path": "cf-menu.svg",
           "type": "Image"
@@ -76,11 +81,6 @@
         {
           "name": "cf-stmt-legend.svg",
           "path": "cf-stmt-legend.svg",
-          "type": "Image"
-        },
-        {
-          "name": "cf-heat-ramp.svg",
-          "path": "cf-heat-ramp.svg",
           "type": "Image"
         }
       ]
@@ -93,5 +93,6 @@
     "allowChangeFilterTypes": true,
     "useEnhancedTooltips": true,
     "useDefaultAggregateDisplayName": true
-  }
+  },
+  "linguisticSchemaSyncVersion": 2
 }

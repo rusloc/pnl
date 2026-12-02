@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "grp_act_fin_cal_month",
   "position": {
     "x": 36,
@@ -563,7 +563,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'Oct'"
+                                "Value": "'Apr'"
                               }
                             }
                           ]
@@ -692,12 +692,12 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true,
     "syncGroup": {
       "groupName": "cf_month",
       "fieldChanges": true,
       "filterChanges": true
-    }
+    },
+    "drillFilterOtherVisuals": true
   },
   "parentGroupName": "grp_act_fin_cal",
   "isHidden": true

@@ -1,12 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "grp_txn_dia",
   "position": {
     "x": 0,
     "y": 0,
     "z": 25350,
     "height": 810,
-    "width": 1440
+    "width": 1440,
+    "tabOrder": 25440
   },
   "visualGroup": {
     "displayName": "Diagram pop-up",
