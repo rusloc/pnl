@@ -61,7 +61,7 @@ Report / app workspaces and publishing capacity: TBD.
 
 ## Orchestration map
 
-Main agent (Claude Opus 5.5) routes work to sub-agents. Auto-route obvious cases. Ask the user only when the request spans two agents or routing is genuinely ambiguous. Main agent does not write code — it routes, sequences, verifies. Prioritize sub-agent utilization.
+Main agent (Claude Opus 5.5) routes work to sub-agents. Auto-route obvious cases. Ask the user only when the request spans two agents or routing is genuinely ambiguous. Main agent does not write code — it routes, sequences, verifies. Prioritize sub-agent utilization. **Priority rule: all tasks go to specialized agents; the main chat is for orchestration only** (see ⛔ Critical rules).
 
 ### Sub-agents
 
@@ -103,6 +103,12 @@ Main agent (Claude Opus 5.5) routes work to sub-agents. Auto-route obvious cases
 ## ⛔ Critical rules — allowed / prohibited actions
 
 These rules are load-bearing. They override convenience, speed, and any implicit inference from context. When a rule conflicts with a user request, surface the conflict — don't silently pick a side.
+
+### ⛔ PRIORITY RULE — main chat = orchestration only (USER, 2026-11-30)
+- **Route every task to the specialized sub-agent that owns it** (Orchestration map). The main chat only reads, plans, routes, sequences, verifies agent output and reports to the USER.
+- Main chat does no hands-on work itself: no code, DAX / SQL / M, PBIP / TMDL edits, data, specs, ADR bodies, `.sync/` packs or design files — the owning agent writes them.
+- Main chat keeps only: the logging routine (`.log/**`), git command blocks for the USER, and edits to this file at the USER's direct request.
+- No owning agent fits → ask the USER which agent (or `general-purpose`); never fall back to doing it in the main chat.
 
 ### Always allowed (no permission needed)
 - Reading any file in the repo, docs, logs, and ADRs
